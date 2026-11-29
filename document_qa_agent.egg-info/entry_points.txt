@@ -1,0 +1,3 @@
+[console_scripts]
+document-qa = doc_qa.cli:main
+document-qa-eval = doc_qa.evaluate:main

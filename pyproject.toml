@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "document-qa-agent"
+version = "0.1.0"
+description = "A simple PDF question-answering agent with search and summary tools"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.30.0",
+    "pypdf>=4.2.0",
+]
+
+[project.scripts]
+document-qa = "doc_qa.cli:main"
+document-qa-eval = "doc_qa.evaluate:main"
+
+[tool.setuptools.packages.find]
+include = ["doc_qa*"]

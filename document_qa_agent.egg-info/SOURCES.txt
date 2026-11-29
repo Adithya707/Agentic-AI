@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+doc_qa/__init__.py
+doc_qa/agent.py
+doc_qa/cli.py
+doc_qa/document.py
+doc_qa/evaluate.py
+document_qa_agent.egg-info/PKG-INFO
+document_qa_agent.egg-info/SOURCES.txt
+document_qa_agent.egg-info/dependency_links.txt
+document_qa_agent.egg-info/entry_points.txt
+document_qa_agent.egg-info/requires.txt
+document_qa_agent.egg-info/top_level.txt
+tests/test_document.py
